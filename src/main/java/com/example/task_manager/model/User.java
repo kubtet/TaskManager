@@ -22,6 +22,7 @@ public class User implements UserDetails {
 
     @Enumerated(EnumType.STRING)
     private Role role;
+
     public User() {
     }
 
@@ -30,6 +31,13 @@ public class User implements UserDetails {
         this.username = username;
         this.password = password;
         this.email = email;
+    }
+
+    public User(String username, String password, String email, Role role) {
+        this.username = username;
+        this.password = password;
+        this.email = email;
+        this.role = role;
     }
 
     public int getId() {
@@ -68,9 +76,4 @@ public class User implements UserDetails {
     public void setEmail(String email) {
         this.email = email;
     }
-}
-
-enum Role {
-    USER,
-    ADMIN
 }
