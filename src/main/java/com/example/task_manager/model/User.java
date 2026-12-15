@@ -15,6 +15,7 @@ public class User implements UserDetails {
     @GeneratedValue(strategy = GenerationType.IDENTITY) // automatic generation of ID
     private int id;
 
+    @Column(unique = true)
     private String username;
     private String password;
     private String email;
