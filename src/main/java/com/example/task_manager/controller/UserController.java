@@ -21,7 +21,7 @@ public class UserController {
         return userRepository.findAll();
     }
 
-    @PostMapping
+    @PostMapping("/users")
     public User addUser(@RequestBody User user) {
         return userRepository.save(user);
     }
