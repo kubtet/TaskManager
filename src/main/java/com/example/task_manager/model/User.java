@@ -1,6 +1,14 @@
 package com.example.task_manager.model;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+
+@Entity
 public class User {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY) // automatic generation of ID
     private int id;
     private String username;
     private String password;
